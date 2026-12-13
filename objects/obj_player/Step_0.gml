@@ -52,3 +52,22 @@ if (hdir != 0 or vdir != 0){
 	image_speed = 0
 	image_index = 0
 }
+
+//dont shake!
+x = round(x);
+y = round(y);
+
+// keep track of facing direction
+
+if (sprite_index == spr_charewd){
+	facing_direction = 2
+}
+if (sprite_index == spr_charewu){
+	facing_direction = 3
+}
+if (sprite_index == spr_charewr){
+	facing_direction = 0
+}
+if (sprite_index == spr_charewl){
+	facing_direction = 1
+}
