@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Blank Pixel Game",
-    "path":"Blank Pixel Game.yyp",
+    "name":"Sprites",
+    "path":"folders/Sprites/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

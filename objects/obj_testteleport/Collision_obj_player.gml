@@ -5,5 +5,5 @@ if (instance_exists(obj_testtp_room1))
 }
 else
 {
-    room_goto(rm_papyrustest);
+    room_goto(rm_test2);
 }

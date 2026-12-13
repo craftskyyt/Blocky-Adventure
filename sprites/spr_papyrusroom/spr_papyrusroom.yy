@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"TestRoomSprites",
-    "path":"folders/RoomSprites/TestRoomSprites.yy",
+    "path":"folders/Sprites/RoomSprites/TestRoomSprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
