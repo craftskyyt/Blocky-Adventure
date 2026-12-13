@@ -15,21 +15,38 @@ if (keyboard_check(vk_shift) or keyboard_check(ord("X"))){
 xspd = (right_key - left_key) * move_spd
 yspd = (down_key - up_key) * move_spd
 
+// collisions
+
+if(place_meeting(x + xspd, y, obj_collider)){
+	
+	xspd = 0
+	
+}
+
+if(place_meeting(x, y + yspd, obj_collider)){
+	
+	yspd = 0
+	
+}
+
 x += xspd
 y += yspd
 
 // animate
-if (xspd > 0){
+var hdir = right_key - left_key;
+var vdir = down_key - up_key;
+
+if (hdir > 0){
 	sprite_index = spr_charewr
-} else if(xspd < 0){
+} else if (hdir < 0){
 	sprite_index = spr_charewl
-} else if(yspd > 0){
+} else if (vdir > 0){
 	sprite_index = spr_charewd
-} else if(yspd < 0){
+} else if (vdir < 0){
 	sprite_index = spr_charewu
 }
 
-if(xspd != 0 or yspd != 0){
+if (hdir != 0 or vdir != 0){
 	image_speed = 1
 } else{
 	image_speed = 0
