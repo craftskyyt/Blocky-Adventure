@@ -10,6 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"TestRooms","folderPath":"folders/Rooms/TestRooms.yy","name":"TestRooms","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -26,7 +27,9 @@
   "ForcedPrefabProjectReferences":[
     {"link":"io.gamemaker.gm_filter_tintfilter-1.0.0","name":"io.gamemaker.gm_filter_tintfilter-1.0.0","path":"io.gamemaker.gm_filter_tintfilter-1.0.0.yyp",},
   ],
-  "IncludedFiles":[],
+  "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"monsterfriendback.otf","CopyToMask":-1,"filePath":"datafiles","name":"monsterfriendback.otf","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+  ],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
@@ -34,6 +37,7 @@
   },
   "name":"Blank Pixel Game",
   "resources":[
+    {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
     {"id":{"name":"obj_collider","path":"objects/obj_collider/obj_collider.yy",},},
     {"id":{"name":"obj_fade","path":"objects/obj_fade/obj_fade.yy",},},
     {"id":{"name":"obj_pausemenu","path":"objects/obj_pausemenu/obj_pausemenu.yy",},},
@@ -58,6 +62,7 @@
     {"id":{"name":"spr_fade","path":"sprites/spr_fade/spr_fade.yy",},},
     {"id":{"name":"spr_papyrusbed","path":"sprites/spr_papyrusbed/spr_papyrusbed.yy",},},
     {"id":{"name":"spr_papyrusroom","path":"sprites/spr_papyrusroom/spr_papyrusroom.yy",},},
+    {"id":{"name":"spr_redheartgui","path":"sprites/spr_redheartgui/spr_redheartgui.yy",},},
     {"id":{"name":"spr_save","path":"sprites/spr_save/spr_save.yy",},},
     {"id":{"name":"spr_testteleporter","path":"sprites/spr_testteleporter/spr_testteleporter.yy",},},
     {"id":{"name":"spr_tiles","path":"sprites/spr_tiles/spr_tiles.yy",},},

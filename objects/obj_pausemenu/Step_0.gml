@@ -1,35 +1,42 @@
+var _up      = keyboard_check_pressed(vk_up);
+var _down    = keyboard_check_pressed(vk_down);
+var _confirm = keyboard_check_pressed(vk_enter) || keyboard_check_pressed(ord("Z"));
+var _cancel  = keyboard_check_pressed(ord("X"));
+
 // open / close with Esc
 if (keyboard_check_pressed(vk_escape))
 {
     menu_open = !menu_open;
-    message = "";
     selected = 0;
+    message = "";
 
-    if (menu_open) instance_deactivate_all(true); // freezes the game, keeps this menu running
+    if (menu_open) instance_deactivate_all(true);
     else instance_activate_all();
+    exit;
 }
 
 if (!menu_open) exit;
 
-// keyboard navigation
-var _count = array_length(options);
-if (keyboard_check_pressed(vk_up))   selected = (selected - 1 + _count) mod _count;
-if (keyboard_check_pressed(vk_down)) selected = (selected + 1) mod _count;
-
-var _confirm = keyboard_check_pressed(vk_enter) || keyboard_check_pressed(ord("Z"));
-
-// X closes the menu (Undertale's cancel button)
-if (keyboard_check_pressed(ord("X")))
+// dismiss message
+if (message != "")
 {
-    menu_open = false;
-    instance_activate_all();
+    if (_confirm || _cancel) message = "";
     exit;
 }
 
-// run the chosen button
-if (_confirm)
+// navigation
+var _n = array_length(options);
+if (_up)   selected = (selected - 1 + _n) mod _n;
+if (_down) selected = (selected + 1) mod _n;
+
+if (_cancel)
 {
-    if (selected == 0) // Load Save
+    menu_open = false;
+    instance_activate_all();
+}
+else if (_confirm)
+{
+    if (selected == 0) // LOAD SAVE
     {
         ini_open("blockyadventure.ini");
         if (ini_section_exists("Save1"))
@@ -51,7 +58,7 @@ if (_confirm)
             message = "No save found!";
         }
     }
-    else if (selected == 1) // Resume
+    else if (selected == 1) // RESUME
     {
         menu_open = false;
         instance_activate_all();
