@@ -6,7 +6,6 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_7CB2F6AD1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
     {"name":"inst_41C3C231_1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
     {"name":"inst_5499FAEE1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
     {"name":"inst_32899828_1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
@@ -19,6 +18,7 @@
     {"name":"inst_18BF2B5F1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
     {"name":"inst_309E910C1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
     {"name":"inst_7B7EB5FD1","path":"rooms/rm_papyrus/rm_papyrus.yy",},
+    {"name":"inst_6FC1B2FB","path":"rooms/rm_papyrus/rm_papyrus.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -37,7 +37,7 @@
         {"$GMRInstance":"v4","%Name":"inst_7B7EB5FD1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7B7EB5FD1","objectId":{"name":"obj_collider","path":"objects/obj_collider/obj_collider.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.3,"scaleY":0.5,"x":220.0,"y":243.0,},
       ],"layers":[],"name":"Collision","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Player","depth":100,"effectEnabled":true,"effectType":null,"gridX":20,"gridY":20,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_7CB2F6AD1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7CB2F6AD1","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":197.0,"y":78.0,},
+        {"$GMRInstance":"v4","%Name":"inst_6FC1B2FB","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6FC1B2FB","objectId":{"name":"obj_warp","path":"objects/obj_warp/obj_warp.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.45,"scaleY":0.3,"x":220.5,"y":237.0,},
       ],"layers":[],"name":"Player","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Furniture","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_6C9176F4_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_6C9176F4_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_papyrusbed","path":"sprites/spr_papyrusbed/spr_papyrusbed.yy",},"x":80.0,"y":173.0,},

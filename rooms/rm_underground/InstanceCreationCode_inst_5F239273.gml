@@ -1,5 +1,5 @@
 target_x = 220
-target_y = 220
+target_y = 205
 target_room = rm_papyrus
 facing = 3
 
