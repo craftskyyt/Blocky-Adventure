@@ -10,8 +10,17 @@ if (keyboard_check_pressed(vk_escape))
     selected = 0;
     message = "";
 
-    if (menu_open) instance_deactivate_all(true);
-    else instance_activate_all();
+    if (menu_open)
+    {
+        global.paused = true;
+        instance_deactivate_all(true);
+        instance_activate_object(obj_player); // keep the player visible
+    }
+    else
+    {
+        global.paused = false;
+        instance_activate_all();
+    }
     exit;
 }
 
@@ -32,6 +41,7 @@ if (_down) selected = (selected + 1) mod _n;
 if (_cancel)
 {
     menu_open = false;
+    global.paused = false;
     instance_activate_all();
 }
 else if (_confirm)
@@ -49,6 +59,7 @@ else if (_confirm)
             ini_close();
 
             menu_open = false;
+            global.paused = false;
             instance_activate_all();
             room_goto(_room);
         }
@@ -61,6 +72,11 @@ else if (_confirm)
     else if (selected == 1) // RESUME
     {
         menu_open = false;
+        global.paused = false;
         instance_activate_all();
+    }
+    else if (selected == 2) // EXIT
+    {
+        game_end();
     }
 }

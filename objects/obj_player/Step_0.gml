@@ -1,3 +1,10 @@
+// freeze the player while the pause menu is open
+if (variable_global_exists("paused") && global.paused)
+{
+	image_speed = 0;
+	exit;
+}
+
 // Movement / control
 
 var up_key = keyboard_check(vk_up)

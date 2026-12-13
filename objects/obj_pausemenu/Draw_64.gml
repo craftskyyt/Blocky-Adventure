@@ -1,6 +1,6 @@
 if (!menu_open) exit;
 
-// draw_set_font(fnt_yourfont);
+draw_set_font(fnt_menu); // change to your font's name
 draw_set_halign(fa_left);
 draw_set_valign(fa_middle);
 
@@ -27,5 +27,8 @@ if (message != "")
     draw_text_ext(30, 178, "* " + message, 14, 260);
 }
 
+// reset draw settings
 draw_set_color(c_white);
+draw_set_halign(fa_left);
 draw_set_valign(fa_top);
+draw_set_font(-1);
