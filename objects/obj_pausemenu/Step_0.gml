@@ -1,3 +1,6 @@
+// playtime counter (stops while any menu is open)
+if (!global.paused) global.playtime += delta_time / 1000000;
+
 var _up      = keyboard_check_pressed(vk_up);
 var _down    = keyboard_check_pressed(vk_down);
 var _confirm = keyboard_check_pressed(vk_enter) || keyboard_check_pressed(ord("Z"));
@@ -71,6 +74,7 @@ else if (_confirm)
             global.load_x = ini_read_real("Save1", "x", 0);
             global.load_y = ini_read_real("Save1", "y", 0);
             global.load_facing = ini_read_real("Save1", "facing", 0);
+            global.playtime = ini_read_real("Save1", "time", 0);
             global.load_pending = true;
             var _room = ini_read_real("Save1", "room", room);
             ini_close();
