@@ -3,8 +3,8 @@ var _down    = keyboard_check_pressed(vk_down);
 var _confirm = keyboard_check_pressed(vk_enter) || keyboard_check_pressed(ord("Z"));
 var _cancel  = keyboard_check_pressed(ord("X"));
 
-// open / close with Esc
-if (keyboard_check_pressed(vk_escape))
+// open / close with Esc (not while the save GUI is open)
+if (keyboard_check_pressed(vk_escape) && !global.save_open)
 {
     menu_open = !menu_open;
     selected = 0;
@@ -12,12 +12,14 @@ if (keyboard_check_pressed(vk_escape))
 
     if (menu_open)
     {
+        audio_play_sound(snd_power, 1, false);
         global.paused = true;
         instance_deactivate_all(true);
-        instance_activate_object(obj_player); // keep the player visible
+        instance_activate_object(obj_player);
     }
     else
     {
+        audio_play_sound(snd_select, 1, false);
         global.paused = false;
         instance_activate_all();
     }
@@ -29,23 +31,38 @@ if (!menu_open) exit;
 // dismiss message
 if (message != "")
 {
-    if (_confirm || _cancel) message = "";
+    if (_confirm || _cancel)
+    {
+        audio_play_sound(snd_select, 1, false);
+        message = "";
+    }
     exit;
 }
 
 // navigation
 var _n = array_length(options);
-if (_up)   selected = (selected - 1 + _n) mod _n;
-if (_down) selected = (selected + 1) mod _n;
+if (_up)
+{
+    selected = (selected - 1 + _n) mod _n;
+    audio_play_sound(snd_guimove, 1, false);
+}
+if (_down)
+{
+    selected = (selected + 1) mod _n;
+    audio_play_sound(snd_guimove, 1, false);
+}
 
 if (_cancel)
 {
+    audio_play_sound(snd_select, 1, false);
     menu_open = false;
     global.paused = false;
     instance_activate_all();
 }
 else if (_confirm)
 {
+    audio_play_sound(snd_select, 1, false);
+
     if (selected == 0) // LOAD SAVE
     {
         ini_open("blockyadventure.ini");

@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sounds","folderPath":"folders/Sounds.yy","name":"Sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"TestRooms","folderPath":"folders/Rooms/TestRooms.yy","name":"TestRooms","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -51,6 +52,10 @@
     {"id":{"name":"rm_test1","path":"rooms/rm_test1/rm_test1.yy",},},
     {"id":{"name":"rm_test2","path":"rooms/rm_test2/rm_test2.yy",},},
     {"id":{"name":"rm_underground","path":"rooms/rm_underground/rm_underground.yy",},},
+    {"id":{"name":"snd_bell","path":"sounds/snd_bell/snd_bell.yy",},},
+    {"id":{"name":"snd_guimove","path":"sounds/snd_guimove/snd_guimove.yy",},},
+    {"id":{"name":"snd_power","path":"sounds/snd_power/snd_power.yy",},},
+    {"id":{"name":"snd_select","path":"sounds/snd_select/snd_select.yy",},},
     {"id":{"name":"Crafting","path":"sprites/Crafting/Crafting.yy",},},
     {"id":{"name":"Grass","path":"sprites/Grass/Grass.yy",},},
     {"id":{"name":"Planks","path":"sprites/Planks/Planks.yy",},},
