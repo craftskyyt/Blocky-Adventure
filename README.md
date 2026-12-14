@@ -10,3 +10,4 @@
 
 
 ### THIS GAME IS A FAN GAME OF ORIGINAL GAME MADE BY TOBY FOX - UNDERTALE/DELTARUIN
+Also, game project is fully open source, Feel free to use them!
