@@ -1,4 +1,4 @@
-# BLOCKY ADVENTURE BETA
+# Bloxel BETA
 
 ## Controls
 - Use arrow keys to move
