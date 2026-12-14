@@ -8,6 +8,9 @@
 - Z - Interact
 - X - Interact 2
 
+## Credits
+- Toby fox (Original game, SFX, Sprites)
+- fluffynoelle (Video tutorial, How to make fan game)
 
 ### THIS GAME IS A FAN GAME OF ORIGINAL GAME MADE BY TOBY FOX - UNDERTALE/DELTARUIN
 Also, game project is fully open source, Feel free to use them!
