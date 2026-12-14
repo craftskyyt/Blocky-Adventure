@@ -63,7 +63,7 @@ else if (state == 1) // "File saved." showing
 {
     if (_confirm || _cancel)
     {
-        audio_play_sound(snd_select, 1, false);
+        // no sound when closing after saving
         gui_open = false;
         global.paused = false;
         global.save_open = false;

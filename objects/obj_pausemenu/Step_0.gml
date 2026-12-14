@@ -17,14 +17,11 @@ if (keyboard_check_pressed(vk_escape) && !global.save_open)
     {
         audio_play_sound(snd_power, 1, false);
         global.paused = true;
-        instance_deactivate_all(true);
-        instance_activate_object(obj_player);
     }
     else
     {
         audio_play_sound(snd_select, 1, false);
         global.paused = false;
-        instance_activate_all();
     }
     exit;
 }
@@ -60,7 +57,6 @@ if (_cancel)
     audio_play_sound(snd_select, 1, false);
     menu_open = false;
     global.paused = false;
-    instance_activate_all();
 }
 else if (_confirm)
 {
@@ -81,7 +77,6 @@ else if (_confirm)
 
             menu_open = false;
             global.paused = false;
-            instance_activate_all();
             room_goto(_room);
         }
         else
@@ -94,7 +89,6 @@ else if (_confirm)
     {
         menu_open = false;
         global.paused = false;
-        instance_activate_all();
     }
     else if (selected == 2) // EXIT
     {

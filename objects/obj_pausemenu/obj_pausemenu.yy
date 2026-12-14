@@ -10,8 +10,8 @@
   "name":"obj_pausemenu",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"FunctionObj",
+    "path":"folders/Objects/FunctionObj.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,7 +31,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"PauseMenuFunction",
+    "path":"sprites/PauseMenuFunction/PauseMenuFunction.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

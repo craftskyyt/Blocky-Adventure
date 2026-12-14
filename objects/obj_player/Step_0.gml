@@ -13,7 +13,7 @@ var left_key = keyboard_check(vk_left)
 var right_key = keyboard_check(vk_right)
 
 // really movement now
-if (keyboard_check(vk_shift) or keyboard_check(ord("X"))){
+if (keyboard_check(vk_shift) ){
 	move_spd = run_spd
 } else{
 	move_spd = walk_spd
