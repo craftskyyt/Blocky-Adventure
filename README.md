@@ -11,6 +11,7 @@
 ## Credits
 - Toby fox (Original game, SFX, Sprites)
 - fluffynoelle (Video tutorial, How to make fan game)
+- Tutoriel Team
 
 ### THIS GAME IS A FAN GAME OF ORIGINAL GAME MADE BY TOBY FOX - UNDERTALE/DELTARUNE
 Also, game project is fully open source, Feel free to use them!
